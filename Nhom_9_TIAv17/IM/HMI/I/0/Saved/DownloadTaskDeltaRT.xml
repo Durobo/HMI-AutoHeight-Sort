@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<DownloadTask xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ProjectInfo ProjectId="8d136c48-b52a-48ef-8466-f10505d8a423" ESProjectName="Nhom_9_TIAv17" ESDeviceName="HMI_RT_1" RtProjectFolderName="Nhom_9_TIAv17.HMI_1[MTP1200 Unified Comfort]" RtProjectName="Nhom_9_TIAv17.HMI_1[MTP1200 Unified Comfort]" DeviceType="MTP1200 Unified Comfort" DeviceVersion="17.0.0.0" CreationTime="12/02/2026 21:45:08" RuntimeAddonFolderName="UCP_7_22" FirmwareFileName="" RuntimeFileName="" PRCV="3.0.0.0" RTCV="16.0.0.0" RTReleaseNo="17.0.0.0" ImageReleaseNo="17.0.0.0" />
+  <DeltaDownload>deltas\118\cds.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaConfig_DistributionInfo.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaConfig_DpValue.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaConfig_LicenseCounter.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaConfig_PeripheralAddress.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaConfig_Smoothing.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaDpIdentification.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaMain.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaTextLibrary_175_1033.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\deltaTextLibrary_94_1033.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\ProjectCharacteristics.rdf</DeltaDownload>
+  <DeltaDownload>deltas\118\config\config.level</DeltaDownload>
+  <DeltaDownload>deltas\118\screens\screen_220.rdf</DeltaDownload>
+</DownloadTask>
